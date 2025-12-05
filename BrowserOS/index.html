@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrowserOS</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="desktop"></div>
+    <div id="taskbar"></div>
+
+    <!-- Initialize Namespace -->
+    <script src="js/init.js"></script>
+
+    <!-- Kernel -->
+    <script src="js/kernel/memory.js"></script>
+    <script src="js/kernel/filesystem.js"></script>
+    <script src="js/kernel/process.js"></script>
+    <script src="js/kernel/scheduler.js"></script>
+    <script src="js/kernel/driverManager.js"></script>
+
+    <!-- UI -->
+    <script src="js/ui/window.js"></script>
+    <script src="js/ui/desktop.js"></script>
+
+    <!-- Drivers -->
+    <script src="js/drivers/display.js"></script>
+    <script src="js/drivers/keyboard.js"></script>
+    <script src="js/drivers/mouse.js"></script>
+    <script src="js/drivers/audio.js"></script>
+    <script src="js/drivers/storage.js"></script>
+
+    <!-- Kernel Main -->
+    <script src="js/kernel/kernel.js"></script>
+
+    <!-- Apps -->
+    <script src="js/apps/terminal.js"></script>
+    <script src="js/apps/filemanager.js"></script>
+    <script src="js/apps/texteditor.js"></script>
+    <script src="js/apps/settings.js"></script>
+
+    <!-- Boot Sequence -->
+    <script src="js/boot/boot.js"></script>
+</body>
+</html>
