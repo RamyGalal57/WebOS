@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrowserOS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="desktop"></div>
+    <div id="taskbar"></div>
+
+    <script src="js/memory.js"></script>
+    <script src="js/ipc.js"></script>
+    <script src="js/kernel.js"></script>
+    <script src="js/filesystem.js"></script>
+    <script src="js/process.js"></script>
+    <script src="js/window.js"></script>
+    <script src="js/apps/shell.js"></script>
+    <script src="js/apps/terminal.js"></script>
+    <script src="js/apps/filemanager.js"></script>
+    <script src="js/apps/texteditor.js"></script>
+    <script src="js/apps/calculator.js"></script>
+    <script src="js/apps/settings.js"></script>
+    <script src="js/drivers/display.js"></script>
+    <script src="js/drivers/keyboard.js"></script>
+    <script src="js/drivers/mouse.js"></script>
+    <script src="js/drivers/storage.js"></script>
+
+    <script>
+        const kernel = new Kernel();
+    </script>
+</body>
+</html>
